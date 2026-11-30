@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "core_version": "0.2.54-954260",
-  "generated": "2026-09-01T22:39:00Z",
+  "core_version": "0.2.56-61e733",
+  "generated": "2026-11-30T19:35:02Z",
   "builds": [
     {
       "os": "darwin",
       "arch": "arm64",
-      "url": "https://raw.githubusercontent.com/begley-blu/fluyt/main/core/v0.2.54-954260/fluyt-darwin-arm64",
-      "sha256": "3b84290e1eaf53cc06a269747b8f34d66eaf6eba1ea865691de4cfca5c061337",
-      "size": 11720992
+      "url": "https://raw.githubusercontent.com/begley-blu/fluyt/main/core/v0.2.56-61e733/fluyt-darwin-arm64",
+      "sha256": "f7d37d34618dbff406a99e6182c2691fe261634b53945e9e68feec8f23642e3a",
+      "size": 11785232
     },
     {
       "os": "linux",
       "arch": "amd64",
-      "url": "https://raw.githubusercontent.com/begley-blu/fluyt/main/core/v0.2.54-954260/fluyt-linux-amd64",
-      "sha256": "a06b8700d883b9dca6c67bc7eee09f108e4395696c13b109b31a19fbf5306a63",
-      "size": 10313888
+      "url": "https://raw.githubusercontent.com/begley-blu/fluyt/main/core/v0.2.56-61e733/fluyt-linux-amd64",
+      "sha256": "62d85e4fab8469159284de49aa292294b980067b2979b3da07e9acf541fa3b88",
+      "size": 10330272
     },
     {
       "os": "windows",
       "arch": "amd64",
-      "url": "https://raw.githubusercontent.com/begley-blu/fluyt/main/core/v0.2.54-954260/fluyt-windows-amd64.exe",
-      "sha256": "f99644a8b7256923976e05d29c691fe817fc65bef2297818b93ba7af2c8766ec",
-      "size": 13833216
+      "url": "https://raw.githubusercontent.com/begley-blu/fluyt/main/core/v0.2.56-61e733/fluyt-windows-amd64.exe",
+      "sha256": "0534eba9c79d5ece933956b325a562a71dcb2cedd316adf84479093610024cf0",
+      "size": 13853184
     }
   ],
-  "signature": "+KCpyG51E6b+y2wuXnbGSshZQGeTW2t7t10xgAAqU/BymVr4S2M4mX4jEcIYQ+81V0bULjGqafNXWX7l/ZbgBw==",
+  "signature": "gbaDPdlpqBv9/w0fBx1BzGuZVL42Uia0I3a9hdF4XW5YImsKjgHcw83KfRjijTi4XijTGQAXjqii/nllt5dwBQ==",
   "signing_key_id": "fluyt-release"
 }
